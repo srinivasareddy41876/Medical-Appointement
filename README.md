@@ -11,11 +11,11 @@ In today's fast changing world, managing medical appointments and services effic
 `Team number` : VH238
 
 | Name    | Email           |
-|-----------------------------|-----------------------------|
-|  KOVVURI SIVA KUMAR REDDY   | kovvurisiva111@gmail.com    |
-|  TANGUDU AAKASH             | aakashtangudu@gmail.com     |
-|  BATTULA SAITEJA            | saitejabattula576@gmail.com |
-|  MUDDE KISHORE              | Kishoremudde@gmail.com      |
+|-----------------------------|--------------------------------|
+|  KOVVURI SIVA KUMAR REDDY   | kovvurisiva111@gmail.com       |
+|  KOTA SRINIVASA REDDY       | srinivasareddy41876@gmail.com  |
+|  BATTULA SAITEJA            | saitejabattula576@gmail.com    |
+|  MUDDE KISHORE              | Kishoremudde@gmail.com         |
 
 <div style="display: flex; flex-wrap: wrap;">
     <img src="https://github.com/sivakumar111/A-COMPREHENSIVE-SYSTEM-FOR-SCHEDULING-MEDICAL-APPOINTMENTS-AND-SERVICES-USING-ARTIFICAL-INTELLIGENT/blob/main/assets/11.png?raw=true" alt="Image 1" style="width: 30%; margin: 5px;">
